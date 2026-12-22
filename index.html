@@ -104,6 +104,29 @@ section + section{border-top:1px solid var(--rule)}
 .kv b{font-weight:800;font-size:19px;line-height:1.35}
 .kv li > span{color:var(--ink2);font-size:16px;line-height:1.55;max-width:40em}
 
+/* 세 가지 */
+.three{list-style:none;margin:32px 0 0;padding:0;border-top:3px solid var(--ink)}
+.three li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.three .n{font-weight:800;font-size:clamp(28px,7vw,40px);line-height:1;color:var(--yellow);font-variant-numeric:tabular-nums}
+.three p{color:var(--ink2);font-size:16px;line-height:1.6;margin-top:8px;max-width:38em}
+
+/* 시즌 1 교재 세 권 */
+.books{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:32px}
+.book{display:grid;grid-template-columns:minmax(0,108px) minmax(0,1fr);gap:18px;align-items:start;align-content:start;border-top:4px solid var(--ink);padding-top:18px}
+.book img{width:100%;border:1px solid var(--rule)}
+.book .tag{margin-top:8px}
+.book ul{list-style:none;margin:14px 0 0;padding:0;grid-column:1/-1}
+.book li{color:var(--ink2);font-size:16px;line-height:1.55;padding:8px 0;border-top:1px solid var(--rule)}
+.book li b{color:var(--ink);font-weight:800;margin-right:.4em}
+.dot{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:48px;border-top:3px solid var(--yellow);padding-top:20px;align-items:center}
+.dot svg{display:block;width:100%;max-width:440px;height:auto}
+.dot .ax{stroke:var(--muted);stroke-width:3}
+.dot .ln{fill:none;stroke:var(--ink);stroke-width:4}
+.dot .pt{fill:var(--ink)}
+.dot .p0{fill:var(--yellow);stroke:var(--bg);stroke-width:3}
+.dot p{color:var(--ink2);font-size:16px;line-height:1.7;margin-top:10px;max-width:36em}
+.week{margin-top:56px}
+
 /* 수강 후기 */
 .rv{margin-top:32px;border-top:3px solid var(--ink);padding-top:18px}
 .rv .who{font-weight:800;font-size:16px;color:var(--yellow)}
@@ -159,6 +182,12 @@ footer a:hover{color:var(--yellow)}
   .proof{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px}
   .proof.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
   .kv li{grid-template-columns:260px minmax(0,1fr);gap:24px}
+  .three li{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:26px 0}
+  .three p,.book li,.dot p{font-size:17px}
+  .books{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+  .book{grid-template-columns:minmax(0,1fr);gap:0}
+  .book img{max-width:220px;margin-bottom:18px}
+  .dot{grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:48px}
   .rows div{grid-template-columns:88px minmax(0,1fr);padding:16px 0}
   .rows dt{font-size:17px}
   .rows dd strong{font-size:19px}
@@ -213,13 +242,24 @@ footer a:hover{color:var(--yellow)}
 
 <section>
   <div class="wrap">
+    <h2>이 수업이 지키는<br>세 가지</h2>
+    <ol class="three">
+      <li><span class="n">1</span><div><h3>목표는 국어 원점수 100입니다</h3><p>아이가 수능 현장에서 ‘문자 그대로’ 완벽한 성과를 내는 것. 그것이 이 수업의 유일한 관심사입니다.</p></div></li>
+      <li><span class="n">2</span><div><h3>처음부터 최고난도로 시작합니다</h3><p>시즌 1 〈기점〉은 기초 과정이 아닙니다. 지문의 난이도만 다를 뿐 해야 하는 행동과 태도는 같기에, 시작부터 <span class="nb">평가원·LEET</span> 최고난도 지문으로 절대 실력을 쌓습니다.</p></div></li>
+      <li><span class="n">3</span><div><h3>가장 정확한 길이 가장 빠른 길입니다</h3><p>지름길 대신 정확한 독해력과 선지 판단의 사고력을 기릅니다. 실전력도 후반으로 미루지 않고 시즌 1부터 함께 다룹니다.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <h2>절대적인 실력의<br>네 요소</h2>
     <p class="lead">넷 다 배워야 하고, 넷 다 배웁니다. 시즌마다 집중하는 요소가 다를 뿐입니다.</p>
     <div class="four">
       <div><h3>순수 독해력</h3><p>문장과 문장을 잇고 다음을 예측한다</p><span class="tag">기점</span></div>
       <div><h3>선지 판단의 명징성</h3><p>정확하게, 그리고 빠르게</p><span class="tag">기점</span></div>
       <div><h3>배경지식</h3><p>연계 교재를 포함해, 효율로</p><span class="tag">단련</span></div>
-      <div><h3>실전 능력</h3><p>앞의 셋을 떨리는 순간에도 그대로</p><span class="tag">파이널</span></div>
+      <div><h3>실전 능력</h3><p>앞의 셋을 떨리는 순간에도 그대로</p><span class="tag">장악</span></div>
     </div>
   </div>
 </section>
@@ -229,13 +269,13 @@ footer a:hover{color:var(--yellow)}
     <h2>같은 지문을 어떻게 읽는지,<br>문장마다</h2>
     <div class="proof">
       <div>
-        <a class="shot" href="img/analysis.png"><img src="img/analysis.png" alt="분석서 실물. 문장 번호마다 그 문장에서 잡아야 할 것을 적어 둔 글" width="1285" height="945" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14.5 14.5"/></svg>크게 보기</span></a>
-        <p class="cap">분석서 실물입니다.</p>
+        <a class="shot" href="img/analysis.png"><img src="img/analysis.png" alt="기점 1 분석서 실물. 왼쪽에는 문장 번호가 붙은 지문, 오른쪽에는 문장마다 그 문장에서 잡아야 할 것을 적어 둔 글" width="1662" height="980" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14.5 14.5"/></svg>크게 보기</span></a>
+        <p class="cap">〈기점 1〉 분석서 실물입니다.</p>
       </div>
       <div>
         <h3>분석서</h3>
         <p class="sub" style="margin-top:10px">아이는 혼자 풀고 나서 자기 읽기와 이 글을 한 줄씩 대봅니다. 어디서 문제가 생겼는지가 보입니다. 수업 교재뿐 아니라 주간지 과제에도 들어가고, 한 줄 한 줄 직접 씁니다.</p>
-        <div class="shot" style="margin-top:20px"><img src="img/analysis-note.png" alt="분석서의 파란 상자. 아이에게 건네는 말" width="556" height="212" loading="lazy" decoding="async"></div>
+        <div class="shot" style="margin-top:20px"><img src="img/analysis-note.png" alt="분석서의 파란 상자. 아이에게 건네는 말" width="478" height="316" loading="lazy" decoding="async"></div>
         <p class="cap">파란 상자는 아이에게 하는 말이라 반말로 씁니다.</p>
       </div>
     </div>
@@ -245,23 +285,73 @@ footer a:hover{color:var(--yellow)}
         <p class="sub" style="margin-top:10px">정답 해설 따로, 선지 다섯 개의 해설을 각각 따로 씁니다. 어느 문단 어느 문장 때문에 틀렸는지까지 적어서 문항 하나에 천 자가 넘습니다.</p>
       </div>
       <div>
-        <a class="shot" href="img/explain.png"><img src="img/explain.png" alt="해설 실물. 정답 해설과 오답 선지별 해설" width="1320" height="1290" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14.5 14.5"/></svg>크게 보기</span></a>
-        <p class="cap">해설 실물입니다.</p>
+        <a class="shot" href="img/explain.png"><img src="img/explain.png" alt="기점 1 해설 실물. 왼쪽에는 문항, 오른쪽에는 정답 해설과 오답 선지별 해설" width="1662" height="1064" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14.5 14.5"/></svg>크게 보기</span></a>
+        <p class="cap">〈기점 1〉 해설 실물입니다.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="books">
   <div class="wrap">
-    <h2>매주 나가는 교재 넷,<br>전부 직접 만듭니다</h2>
-    <ul class="kv">
-      <li><b>수업 교재와 주간지</b><span>수업은 독서 3지문, 문학 5~6지문. 주간지는 매일 독서 한 지문, 문학 한 지문으로 배운 것을 체화합니다.</span></li>
-      <li><b>하루 한 지문, 취약 제재</b><span>경제, 과학기술, 동서양 철학처럼 아이들이 어려워하는 제재를 매주 한 테마씩 다섯 지문.</span></li>
-      <li><b>문학 하프 모의고사</b><span>문학 네 세트를 25분 안에.</span></li>
-      <li><b><span class="nb">화법·언어·작문</span> 주간지</b><span>매주 두 세트.</span></li>
-      <li><b class="y">여름과 가을에는</b><span>시대인재 서바이벌 모의고사, 엑셀러레이터, 연계 반영 문학 하프 모의고사 등 교재가 추가됩니다.</span></li>
-    </ul>
+    <h2>수업 날은 기점,<br>나머지 날은 DOT BY DOT</h2>
+    <p class="lead">수업 날에는 기점을 함께 읽고, 수업이 없는 날에는 DOT BY DOT을 매일 혼자 풉니다. 문법은 언어 100제로 따로 다집니다.</p>
+
+    <div class="books">
+      <div class="book">
+        <img src="img/cover_gijeom.jpg" alt="기점 1 표지" width="1000" height="1414" loading="lazy" decoding="async">
+        <div><h3>기점</h3><span class="tag">수업 교재, 4주에 한 권</span></div>
+        <ul>
+          <li><b>한 주</b>독서 3지문, 문학 4~5지문</li>
+          <li><b>한 권</b>4주 분량. 기점 1은 4주 30지문</li>
+          <li><b>해설</b>지문은 문장마다 분석, 문항은 선지마다 해설</li>
+        </ul>
+      </div>
+      <div class="book">
+        <img src="img/cover_dot.jpg" alt="DOT BY DOT 1주차 표지" width="1000" height="1414" loading="lazy" decoding="async">
+        <div><h3>DOT BY DOT</h3><span class="tag">주간지, 매주 한 권</span></div>
+        <ul>
+          <li><b>필수</b>하루 독서 1, 문학 1. 평가원 기출과 LEET, 지문 분석과 문항 해설</li>
+          <li><b>선택</b>하루 독서 1, 문학 1. 사설 모의고사, 문항 해설과 FAQ</li>
+          <li><b>책 뒤</b>화법과 언어 모의고사 2세트, 세트당 10문항</li>
+        </ul>
+      </div>
+      <div class="book">
+        <img src="img/cover_100.jpg" alt="언어 100제 표지" width="1000" height="1414" loading="lazy" decoding="async">
+        <div><h3>언어 100제</h3><span class="tag">과제, 4주에 한 권</span></div>
+        <ul>
+          <li><b>시즌 1</b>세 권. 1권은 개강 주에 배부</li>
+          <li><b>구성</b>음운부터 국어사까지 8단원</li>
+          <li><b>쓰는 법</b>한 번 풀고 덮지 않고 여러 번 회독</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="dot">
+      <svg viewBox="0 0 440 300" role="img" aria-label="가로축은 시간, 세로축은 혼자 읽고 혼자 판단하는 힘. 첫 점에서 시작한 점들이 이어져 오르는 선">
+        <line class="ax" x1="30" y1="270" x2="430" y2="270"/>
+        <line class="ax" x1="30" y1="270" x2="30" y2="10"/>
+        <polyline class="ln" points="60,240 95,222 130,228 165,198 200,186 235,192 270,156 305,140 340,146 375,104 410,80"/>
+        <g class="pt"><circle cx="95" cy="222" r="7"/><circle cx="130" cy="228" r="7"/><circle cx="165" cy="198" r="7"/><circle cx="200" cy="186" r="7"/><circle cx="235" cy="192" r="7"/><circle cx="270" cy="156" r="7"/><circle cx="305" cy="140" r="7"/><circle cx="340" cy="146" r="7"/><circle cx="375" cy="104" r="7"/><circle cx="410" cy="80" r="7"/></g>
+        <circle class="p0" cx="60" cy="240" r="13"/>
+      </svg>
+      <div>
+        <h3>왜 DOT BY DOT인가</h3>
+        <p>수업에서 찍는 첫 점이 기점입니다. 점 하나로는 선이 되지 않습니다. 나머지 점은 수업이 없는 날 아이가 매일 혼자 찍고, 그 점들이 이어져 선이 됩니다. 가로축은 시간, 세로축은 점수가 아니라 <strong class="y">혼자 읽고 혼자 판단하는 힘</strong>입니다. 수능장에서는 누구나 혼자 읽습니다.</p>
+      </div>
+    </div>
+
+    <div class="week">
+      <h3>시즌 1, 아이의 한 주</h3>
+      <ul class="kv" style="margin-top:18px">
+        <li><b>수업 날</b><span>기점. 3시간 30분 동안 독서 3지문, 문학 4~5지문을 함께 읽습니다.</span></li>
+        <li><b>월 ~ 금</b><span>DOT BY DOT. 하루 네 지문, 1시간 이상. 혼자 풀고, 혼자 분석한 뒤 해설과 맞춰 봅니다.</span></li>
+        <li><b>주 2회</b><span>화법과 언어 모의고사. DOT BY DOT 뒤의 2세트를 한 번에 한 세트씩, 15분을 재고 풉니다.</span></li>
+        <li><b>틈틈이</b><span>언어 100제. 틀린 개념이 나오면 같은 단원을 다시 펴 봅니다.</span></li>
+        <li><b>언제든</b><span>모르는 것은 질답 시스템으로. 조교가 아니라 강사가 직접 답합니다.</span></li>
+        <li><b class="y">시즌 2부터는</b><span>단련 수업 교재, 엑셀러레이터, Connectome 문법, 고난도 독서 하프가 더해지고, 장악에서는 〈____ IS ALL YOU NEED〉와 연계 반영 문학 하프 모의고사로 이어집니다.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -317,7 +407,7 @@ footer a:hover{color:var(--yellow)}
     </article>
 
     <article class="rv">
-      <p class="who">중동고 ○○○</p>
+      <p class="who">휘문고 ○○○</p>
       <p class="say">“초반에 좀 힘들더라도 나중에 성적으로 돌아오니까 초반을 잘 버티라고 말해주고 싶습니다”</p>
       <details>
         <summary>전문 읽기</summary>
@@ -332,7 +422,7 @@ footer a:hover{color:var(--yellow)}
     </article>
 
     <article class="rv">
-      <p class="who">휘문고 ○○○</p>
+      <p class="who">중동고 ○○○</p>
       <p class="say">“칸트,헤겔,에이어 등 혼자 풀때는 전혀 이해하지 못하고 문제도 많이 틀렸던 평가원 지문들이 마지막 시즌이 되니 술술 읽혔습니다.”</p>
       <details>
         <summary>전문 읽기</summary>
@@ -471,44 +561,48 @@ footer a:hover{color:var(--yellow)}
 <section id="curriculum">
   <div class="wrap">
     <h2>2028학년도 Curriculum</h2>
-    <p class="lead">기점에서 배우고, 단련에서 적용하고, 파이널에서 각자의 한 끗을 채웁니다.</p>
+    <p class="lead">기점에서 배우고, 단련에서 적용하고, 장악에서 각자의 한 끗을 채웁니다.</p>
 
     <div class="season">
       <h3>기점 <span class="hj" lang="zh-Hant">起點</span></h3>
-      <p class="when">12월 26일 개강, 3월 학평 직전까지. 여기서 배웁니다.</p>
+      <p class="when">개강부터 3월 학평 직전까지. 여기서 배웁니다.</p>
       <dl class="rows">
-        <div><dt>독서</dt><dd><strong>출제자의 시선으로 사고를 재설계하다</strong><span>평가원, LEET, PSAT 고난도 지문으로 독해 감각을 만들고, 여러 지문의 공통 독해 포인트로 일관된 독해 태도를 세웁니다.</span></dd></div>
+        <div><dt>독서</dt><dd><strong>출제자의 시선으로 사고를 재설계하다</strong><span><span class="nb">평가원·LEET</span> 고난도 지문으로 독해 감각을 만들고, 여러 지문의 공통 독해 포인트로 일관된 독해 태도를 세웁니다.</span></dd></div>
         <div><dt>문학</dt><dd><strong>오답의 논리를 해체하고 확실성을 체화하다</strong><span>평가원 문항으로 출제 논리를 배우고, 매력적인 오답 선지를 분석해 선지 판단의 명징성을 올립니다.</span></dd></div>
-        <div><dt>주간지</dt><dd><strong>첫 주부터 매일 독서 하나, 문학 하나, <span class="nb">화법·언어·작문</span> 두 세트</strong><span>가장 중요한 것은 반복입니다. 배운 읽는 법을 매일 되풀이해 자기 것으로 만듭니다.</span></dd></div>
-        <div><dt>실모</dt><dd><strong>3월 학평 전 차준호 모의고사 현장 응시 2회</strong></dd></div>
+        <div><dt>교재</dt><dd><strong>〈기점〉 수업, 〈DOT BY DOT〉 매주 과제, <span class="nb">〈언어 100제〉</span> 4주에 한 권</strong><span>가장 중요한 것은 반복입니다. 배운 읽는 법을 매일 되풀이해 자기 것으로 만듭니다.</span></dd></div>
+        <div><dt>병행</dt><dd><strong>차준호 모의고사</strong><span>2월부터 매월 1회.</span></dd></div>
+        <div><dt>실모</dt><dd><strong>3월 학평 전 현장 응시 2회</strong><span>시대인재 서바이벌 1회, 차준호 모의고사 1회.</span></dd></div>
       </dl>
     </div>
 
     <div class="season">
       <h3>단련 <span class="hj" lang="zh-Hant">鍛鍊</span></h3>
-      <p class="when">3월 27일 ~ 8월 7일, 수업 12주. 여기서 적용합니다.</p>
+      <p class="when">3월 말 ~ 8월. 여기서 적용합니다.</p>
       <dl class="rows">
         <div><dt>독서</dt><dd><strong>고난도 독해를 통한 사고의 입체화</strong><span>영역별 기출 분석으로 취약 제재의 독해 자신감과 배경지식을 만들고, <span class="nb">수특·수완</span> 필수 지문에 기점의 읽는 법을 그대로 적용합니다.</span></dd></div>
         <div><dt>문학</dt><dd><strong>확실한 실력에 연계를 더하다</strong><span>기출 분석으로 갈래별 행동 강령을 다지고, <span class="nb">수특·수완</span> 전 작품의 출제 가능 요소를 정리합니다.</span></dd></div>
-        <div><dt>실모</dt><dd><strong>6월 모평 전 시대인재 서바이벌 현장 응시 1, 2, 3회</strong></dd></div>
-        <div><dt>휴강</dt><dd><strong>중간고사 4주, 기말고사 4주</strong><span>휴강 중 공부할 자료를 따로 드리고, 카톡 질문은 열려 있습니다.</span></dd></div>
+        <div><dt>교재</dt><dd><strong>단련 수업 교재</strong><span><span class="nb">수특·수완</span> 분석서.</span></dd></div>
+        <div><dt>병행</dt><dd><strong>차준호 모의고사, 엑셀러레이터, <span class="nb">Connectome 문법,</span> 고난도 독서 하프</strong><span>차준호 모의고사 매월 1회(연계 반영), 엑셀러레이터 주간지 3~6월 매주, Connectome 문법 상반기 1권, 고난도 독서 하프 4~8월 매월 2회.</span></dd></div>
+        <div><dt>실모</dt><dd><strong>6월 모평 전 2회, 8월 모평 전 3회 현장 응시</strong><span>시대인재 서바이벌.</span></dd></div>
+        <div><dt>휴강</dt><dd><strong>중간고사 4주, 기말고사 4주</strong><span>휴강 중 공부할 자료를 따로 드리고, 질답 시스템은 열려 있습니다.</span></dd></div>
       </dl>
     </div>
 
-    <p class="mid"><b>8월 모평 대비 현장 응시</b><br><span class="sub">8월 14일, 8월 21일. 서바이벌 현장 응시 2회와 직전 행동 강령.</span></p>
 
     <div class="season hi">
-      <h3 class="y">____ IS ALL YOU NEED</h3>
-      <p class="when">8월 28일 ~ 11월 13일, 12주. 여기서 각자의 한 끗을 채웁니다.</p>
+      <h3 class="y">장악 <span class="hj" lang="zh-Hant">掌握</span></h3>
+      <p class="when">8월 말 ~ 수능. 여기서 각자의 한 끗을 채웁니다.</p>
       <dl class="rows">
         <div><dt>독서</dt><dd><strong>실전 대응력의 완결판</strong><span>실전적 독해와 이상적 독해를 합치고, 극도의 긴장 속에서도 놓쳐서는 안 되는 행동 강령을 익힙니다.</span></dd></div>
         <div><dt>문학</dt><dd><strong>평가원형 실전 감각의 완성</strong><span>역대 주요 출제 포인트와 <span class="nb">수특·수완</span> 연계 작품을 총정리하고, 시간 압박 속에서 실마리를 찾는 연습을 합니다.</span></dd></div>
-        <div><dt>실모</dt><dd><strong>매주 시대인재 서바이벌 모의고사와 엑셀러레이터, <span class="nb">연계 반영</span> 문학 하프 <span class="nb">모의고사 등 교재</span></strong></dd></div>
+        <div><dt>교재</dt><dd><strong><span class="nb">〈____ IS ALL YOU NEED〉</span> 파이널 교재, <span class="nb">연계 반영</span> 문학 하프 모의고사</strong></dd></div>
+        <div><dt>병행</dt><dd><strong>차준호 모의고사, 엑셀러레이터, <span class="nb">Connectome 문법</span></strong><span>차준호 모의고사 매월 1회(연계 반영), 엑셀러레이터 하반기 1권, Connectome 문법 하반기 1권.</span></dd></div>
+        <div><dt>실모</dt><dd><strong>매주 현장 응시</strong><span>시대인재 서바이벌.</span></dd></div>
         <div><dt>소통</dt><dd><strong>매주 실모 후 학생과 소통, <span class="nb">1년치 성적 기록</span></strong><span>기점부터 현장에서 본 모든 시험을 기록합니다. 수업 날도 OMR로 채점합니다. 그 데이터로 표지 빈칸에 들어갈 단어를 아이와 같이 찾습니다.</span></dd></div>
       </dl>
     </div>
 
-    <p class="note" style="margin-top:20px">날짜는 토요일반 기준이고 월요일반은 이틀 뒤입니다. 수능은 2027년 11월 18일(목)이며, 8월 모평 날짜는 평가원 공고 후 확정됩니다.</p>
+    <p class="note" style="margin-top:20px">수능은 2027년 11월 18일(목)입니다. 학평과 모평 날짜는 공고 후 확정되며, 8월 모평은 교육부 발표 기준 8월 4~5주입니다.</p>
   </div>
 </section>
 
@@ -519,7 +613,7 @@ footer a:hover{color:var(--yellow)}
       <li><b>입반 조건</b><span>고2 모의고사 국어 <strong class="y">백분위 98 이상</strong></span></li>
       <li><b>토요일반</b><span>09:30 ~ 13:00, 12월 26일 개강</span></li>
       <li><b>월요일반</b><span>18:00 ~ 21:30, 12월 28일 개강</span></li>
-      <li><b>관리</b><span>수업 전 개별 상담, 개별 카톡 질의응답, 강사 직접 피드백, 현장 응시 성적 1년 기록</span></li>
+      <li><b>관리</b><span>수업 전 개별 상담, 질답 시스템, 강사 직접 피드백, 현장 응시 성적 1년 기록</span></li>
     </ul>
   </div>
 </section>
